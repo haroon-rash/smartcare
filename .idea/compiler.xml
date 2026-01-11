@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="pharmacy-service" />
+        <module name="auth-service" />
+        <module name="discovery-server" />
+        <module name="emr-service" />
+        <module name="appointment-service" />
+        <module name="doctor-service" />
+        <module name="api-gateway" />
+        <module name="reporting-service" />
+        <module name="patient-service" />
+        <module name="notification-service" />
+        <module name="lab-service" />
+        <module name="billing-service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api-gateway" options="-parameters" />
+      <module name="appointment-service" options="-parameters" />
+      <module name="auth-service" options="-parameters" />
+      <module name="billing-service" options="-parameters" />
+      <module name="discovery-server" options="-parameters" />
+      <module name="doctor-service" options="-parameters" />
+      <module name="emr-service" options="-parameters" />
+      <module name="lab-service" options="-parameters" />
+      <module name="notification-service" options="-parameters" />
+      <module name="patient-service" options="-parameters" />
+      <module name="pharmacy-service" options="-parameters" />
+      <module name="reporting-service" options="-parameters" />
+    </option>
+  </component>
+</project>

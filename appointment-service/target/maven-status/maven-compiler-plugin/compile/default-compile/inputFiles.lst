@@ -1,0 +1,10 @@
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/domain/AppointmentStatus.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/infrastructure/clients/DoctorClient.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/interfaces/AppointmentController.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/application/AppointmentResponse.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/domain/Appointment.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/infrastructure/AppointmentRepository.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/AppointmentServiceApplication.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/application/AppointmentService.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/infrastructure/clients/PatientClient.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/appointment-service/src/main/java/com/smartcare/appointment/application/AppointmentRequest.java

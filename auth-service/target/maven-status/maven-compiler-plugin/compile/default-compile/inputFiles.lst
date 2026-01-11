@@ -1,0 +1,12 @@
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/AuthRequest.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/CustomUserDetailsService.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/AuthServiceApplication.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/AuthResponse.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/domain/UserCredential.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/CustomUserDetails.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/AuthService.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/interfaces/AuthController.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/JwtService.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/infrastructure/UserCredentialRepository.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/application/RegisterRequest.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/auth-service/src/main/java/com/smartcare/auth/config/AuthConfig.java

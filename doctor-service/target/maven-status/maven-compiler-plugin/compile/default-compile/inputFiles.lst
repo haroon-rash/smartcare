@@ -1,0 +1,8 @@
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/interfaces/DoctorController.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/application/DoctorService.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/domain/Doctor.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/DoctorServiceApplication.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/infrastructure/DoctorRepository.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/domain/Specialization.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/application/DoctorResponse.java
+/home/haroon/.gemini/antigravity/playground/ultraviolet-andromeda/smartcare-hms/doctor-service/src/main/java/com/smartcare/doctor/application/DoctorRegistrationRequest.java

@@ -1,0 +1,12 @@
+com/smartcare/appointment/domain/Appointment.class
+com/smartcare/appointment/application/AppointmentService.class
+com/smartcare/appointment/AppointmentServiceApplication.class
+com/smartcare/appointment/application/AppointmentResponse.class
+com/smartcare/appointment/domain/AppointmentStatus.class
+com/smartcare/appointment/infrastructure/clients/PatientClient.class
+com/smartcare/appointment/infrastructure/AppointmentRepository.class
+com/smartcare/appointment/interfaces/AppointmentController.class
+com/smartcare/appointment/application/AppointmentRequest.class
+com/smartcare/appointment/domain/Appointment$AppointmentBuilder.class
+com/smartcare/appointment/application/AppointmentResponse$AppointmentResponseBuilder.class
+com/smartcare/appointment/infrastructure/clients/DoctorClient.class
